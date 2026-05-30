@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechZone Guatemala</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#111827;
+    text-align:center;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#60a5fa;
+}
+
+.banner{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.banner h1{
+    margin-bottom:10px;
+}
+
+section{
+    background:white;
+    margin:20px;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#1f2937;
+    margin-bottom:15px;
+}
+
+.productos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.perfil{
+    text-align:center;
+}
+
+.perfil img{
+    width:220px;
+    border-radius:10px;
+    margin-bottom:15px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.contacto p{
+    margin:10px 0;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+footer a:hover{
+    color:#60a5fa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>TechZone Guatemala</h1>
+    <p>Tecnología e innovación para todos</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#acerca">Acerca de</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="banner" id="inicio">
+    <h1>Bienvenido a TechZone Guatemala</h1>
+    <p>Tu mejor opción en computadoras, accesorios y tecnología.</p>
+</div>
+
+<section>
+    <h2>Misión</h2>
+    <p>
+        Brindar productos tecnológicos de alta calidad y ofrecer un servicio confiable,
+        accesible y eficiente para nuestros clientes.
+    </p>
+
+    <br>
+
+    <h2>Visión</h2>
+    <p>
+        Ser una empresa reconocida en Guatemala por su innovación,
+        calidad y compromiso con la tecnología.
+    </p>
+</section>
+
+<section>
+    <h2>Promociones</h2>
+
+    <ul>
+        <li>10% de descuento en laptops gamer.</li>
+        <li>Audífonos inalámbricos en oferta.</li>
+        <li>Envío gratis en compras mayores a Q500.</li>
+    </ul>
+</section>
+
+<section id="productos">
+
+    <h2>Productos y Servicios</h2>
+
+    <div class="productos">
+
+        <div class="card">
+            <h3>Laptop Gamer</h3>
+            <p>Ideal para estudios y videojuegos.</p>
+            <strong>Q7,500</strong>
+        </div>
+
+        <div class="card">
+            <h3>Teclado RGB</h3>
+            <p>Diseño moderno e iluminación LED.</p>
+            <strong>Q350</strong>
+        </div>
+
+        <div class="card">
+            <h3>Mouse Gamer</h3>
+            <p>Máxima precisión y comodidad.</p>
+            <strong>Q150</strong>
+        </div>
+
+        <div class="card">
+            <h3>Power Bank</h3>
+            <p>20,000 mAh de capacidad.</p>
+            <strong>Q250</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Nuestros Valores</h2>
+
+    <ul>
+        <li>Responsabilidad</li>
+        <li>Innovación</li>
+        <li>Compromiso</li>
+        <li>Calidad</li>
+        <li>Honestidad</li>
+    </ul>
+
+</section>
+
+<section id="acerca">
+
+    <h2>Acerca del Creador</h2>
+
+    <div class="perfil">
+
+        <!-- Cambia el nombre por el de tu fotografía -->
+        <img src="WhatsApp Image 2026-05-29 at 9.30.34 PM.jpeg" alt="Fotografía">
+
+        <h3>Marco Antonio Reyes García</h3>
+
+        <p><strong>Carné:</strong> 3190-26-16357</p>
+
+        <p><strong>Correo:</strong> mreyesq39@miumg.edu.gt</p>
+
+        <p>
+            Estudiante de Ingeniería en Sistemas de Información
+        </p>
+
+    </div>
+
+</section>
+
+<section id="contacto" class="contacto">
+
+    <h2>Contacto</h2>
+
+    <p><strong>Teléfono:</strong> +502 5555-5555</p>
+
+    <p><strong>Correo:</strong> info@techzone.com</p>
+
+    <p><strong>Dirección:</strong> Ciudad de Guatemala</p>
+
+</section>
+
+<footer>
+
+    <p>TechZone Guatemala</p>
+
+    <p>Tecnología que impulsa tu futuro.</p>
+
+    <br>
+
+    <a href="https://facebook.com">Facebook</a>
+    <a href="https://instagram.com">Instagram</a>
+    <a href="https://tiktok.com">TikTok</a>
+
+</footer>
+
+</body>
+</html>
